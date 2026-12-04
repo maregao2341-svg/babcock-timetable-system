@@ -3,12 +3,11 @@
 ## Title
 Design and Implementation of a Course–Venue–Lecturer Timetable Management System Using Java: A Babcock University Case Study
 
-**Student:** [Your name]  
-**Matric number:** [Your number]  
-**Department:** [Your department]  
-**Course:** [Course code/title]  
-**Supervisor:** [Supervisor]  
-**Date:** [Date]
+**Student:**Marega Oghenekaro  
+**Matric number:** 25/2341
+**Department:** Informationtechnology
+**Course:** cos201 
+**Date:** 31/11/26
 
 ## Abstract
 This project presents a simplified desktop timetable management application developed with Java Swing. It records lecture schedules containing course, lecturer, venue, student group, day, time and duration. The program validates proposed allocations to prevent simultaneous bookings of a lecturer, venue or student group. It stores data in CSV format and exports timetable reports to Excel and PDF. The application was developed as an independent academic demonstration and uses fictional sample allocations. It does not connect to official university systems.
