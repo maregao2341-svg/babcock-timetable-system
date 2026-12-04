@@ -1,0 +1,12 @@
+Code,Title,Lecturer,Venue,Group,Day,Start,Duration
+"COS201","Object-Oriented Programming","Dr. Ada James","Hall A","CSC 200L A",0,8,2
+"ITGY 315","Penetration Testing and Ethical Hacking","Dr Ogu","New Horizon room 3","IT group b",0,10,2
+"COS203","Computer Architecture","Mr. Tunde Bello","Hall B","CSC 200L A",0,11,2
+"IFT310","Mobile App Development","Dr. Grace Okoro","ICT Lab","IFT 300L A",0,14,2
+"GEDS201","Entrepreneurship","Mrs. Ijeoma Cole","Hall A","BUS 200L A",1,9,2
+"COS205","Database Systems","Dr. Ada James","ICT Lab","CSC 200L A",1,14,2
+"COS201","Object-Oriented Programming","Dr. Ada James","Hall B","CSC 200L A",2,8,2
+"IFT310","Mobile App Development","Dr. Grace Okoro","ICT Lab","IFT 300L A",2,14,2
+"COS207","Operating Systems","Mr. Tunde Bello","Hall A","CSC 200L A",3,8,2
+"GEDS201","Entrepreneurship","Mrs. Ijeoma Cole","Hall B","BUS 200L A",3,11,2
+"COS209","Computer Networks","Dr. Grace Okoro","Hall A","CSC 200L A",4,9,2
